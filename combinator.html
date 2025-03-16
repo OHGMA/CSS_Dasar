@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Combinator</title>
+    <style>
+        div p { /* no 1 */
+        color:red;
+        }
+        div > p { /* no 2 */
+        background-color: yellow;
+        }
+        div + p { /* no 3 */
+        background-color: darkgray;
+        }
+        div ~ p { /* no 4 */
+        color: cyan;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <p>Selector no 1 akan mempengaruhi semua elemen p yang ada di dalam div</p>
+        <p>Selector no 2 sama seperti selector no 1 hanya akan mempengaruhi elemen p yang ada di dalam div</p>
+    </div>
+    <p>Selector no 3 menargetkan elemen p yang berada tepat setelah div</p>
+    <p>Selector no 4 menargetkan semua elemen p yang muncul setelah div</p>
+</body>
+</html>
